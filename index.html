@@ -133,6 +133,7 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--accent)}
 #done{position:absolute;z-index:6;left:50%;top:calc(var(--pt) + 40px);transform:translate(-50%,-10px) scale(.9);background:#12a05cf2;color:#fff;border-radius:999px;padding:12px 26px 12px 16px;display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;opacity:0;pointer-events:none;box-shadow:0 8px 24px #0004;transition:opacity .18s,transform .18s}
 #done b{width:30px;height:30px;border-radius:50%;background:#fff;color:#12a05c;display:grid;place-items:center;font-size:19px}
 #done.on{opacity:1;transform:translate(-50%,0) scale(1)}
+#btnSet{width:auto;padding:0 14px 0 11px;border-radius:999px;display:flex;align-items:center;gap:5px;font-size:15px;font-weight:600;white-space:nowrap}
 #pv{touch-action:none}
 .zoomBar{position:absolute;z-index:3;bottom:calc(var(--pb) + 12px);left:calc(var(--pl) + (100% - var(--pl) - var(--pr))/2);transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:#000a;border-radius:999px;padding:5px 8px}
 .zoomBar,.zoomBar[hidden]{display:none!important}
@@ -203,7 +204,7 @@ input[type=text],input[type=password],input[type=date],textarea,select{backgroun
   <div id="msg"></div>
   <div class="top">
     <button class="pill" id="btnInfo" type="button"></button>
-    <button class="ic" id="btnSet" type="button" aria-label="設定">⚙</button>
+    <button class="ic" id="btnSet" type="button"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round" fill-rule="evenodd" d="M9.97 4.68L10.25 1.55L13.75 1.55L14.03 4.68L15.74 5.39L18.16 3.37L20.63 5.84L18.61 8.26L19.32 9.97L22.45 10.25L22.45 13.75L19.32 14.03L18.61 15.74L20.63 18.16L18.16 20.63L15.74 18.61L14.03 19.32L13.75 22.45L10.25 22.45L9.97 19.32L8.26 18.61L5.84 20.63L3.37 18.16L5.39 15.74L4.68 14.03L1.55 13.75L1.55 10.25L4.68 9.97L5.39 8.26L3.37 5.84L5.84 3.37L8.26 5.39ZM12 8.4a3.6 3.6 0 1 0 0 7.2a3.6 3.6 0 1 0 0-7.2Z"/></svg><span>設定</span></button>
   </div>
   <div id="zoomBar" class="zoomBar" hidden><button type="button" data-z="1">1×</button><button type="button" data-z="2">2×</button><button type="button" data-z="3">3×</button><span id="zoomV">1.0×</span></div>
   <button id="driveBanner" class="cloud warn" type="button" hidden>① 最初に、写真の保存先（Googleドライブ）を設定してください ›</button>
